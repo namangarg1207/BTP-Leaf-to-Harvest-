@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btp-leaf-to-harvest"
+version = "0.1.0"
+description = "Phase I code: data audit, district yield panel, disease-pressure indices"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

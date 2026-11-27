@@ -1,0 +1,14 @@
+# Large / re-downloadable data: never commit
+data/raw/*
+!data/raw/.gitkeep
+data/cache/*
+!data/cache/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+# Small derived tables in data/processed ARE committed
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
